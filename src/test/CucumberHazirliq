@@ -1,0 +1,44 @@
+Bugune qeder kitabxanalari nece elave edirdik?
+Maven-den repository adi vererek Prject structure vasitesi ile
+
+Nece bashladiq?
+
+1. JUnit + Selenium ile teste bashladiq
+    Catishmazliq : eyni anda bir nece testi run ede bilmirdik
+
+2. TestNG + Selenium
+
+3. Cucumber ile Testing
+    Cucumber + Gherkin + Selenium + TestNG ve.s kimi lazim olan kitabxanalar artiq
+    her seferinde frameworku yeniden qurmaga ehtiyac qalmayacaq.
+
+    Bes bu kitabnxanalar ne vasitesi ile gelecek ?
+    POM.xml (Project Object Model) -> ! Page Object Model (TestNG) deyil
+
+
+
+ Bes bu Layiheni (Project) nece hazirlayacam?
+
+ 1. New Project-e klik edirik -> Project Build Sysytem olaraq Maven secirik,
+    JDK versiya olaraq en sonuncu versiyani secin
+
+ 2. Maven-da acilan bu layihede asagidaki qovluqlar olacaq
+    main : Developer-in source kodlari olur
+    test : Tester-in kodlari olur
+
+ 3. Maven-in verdiyi qurulusha esasen Test-e uygun olaraq Cucumber-a uygun qovluqlar acilir
+
+            FeatureFiles        -> .feature sonluqlu (tipinde) yeni test ssenari elave olunur
+            StepDefinitions      -> Cucumber Step-lerin Java kodlari
+            Pages               -> Page Object Model-e uygun class-lar yaradilir
+            Utilities           -> Driver ve diger Tools-lar (Komekci classlar)
+            Runners             -> Testleri ishe salan runner class-lar olur
+
+ 4 - Mueyyen tenzimlemeler edilir
+        a) Intellij-de gerekli olan plugin elave olunur (sadece 1 defe edilir)
+            1 - TestNG
+            2 - Cucumber for Java
+            3 - Gherkin Language
+
+        b) POM.xml -> Project Object Model Tenzimlemeleri
+            Lazimli kitabxanalar elave olunur Mes: Selenium, Cucumber, TestNG ve.s
