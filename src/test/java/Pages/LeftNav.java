@@ -26,8 +26,7 @@ public class LeftNav extends ParentPage {
     @FindBy(xpath = "//a[text()='Log Out']")
     public WebElement btnLogout;
 
-
-
-
+    @FindBy(xpath = "//a[text()='Bill Pay']")
+    public WebElement billPay;
 
 }

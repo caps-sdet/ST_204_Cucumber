@@ -51,6 +51,39 @@ public class DialogContent extends ParentPage{
     public WebElement welcome;
 
 
+    // For Bill Payment Page
+    @FindBy(xpath = "//input[@name='payee.name']")
+    public WebElement payeeName;
+
+    @FindBy(xpath = "//input[@name='payee.address.street']")
+    public WebElement payeeAdress;
+
+    @FindBy(xpath = "//input[@name='payee.address.city']")
+    public WebElement payeeCity;
+
+    @FindBy(xpath = "//input[@name='payee.address.state']")
+    public WebElement payeeState;
+
+    @FindBy(xpath = "//input[@name='payee.address.zipCode']")
+    public WebElement payeeZipCode;
+
+    @FindBy(xpath = "//input[@name='payee.phoneNumber']")
+    public WebElement payeePhone;
+
+    @FindBy(xpath = "//input[@name='payee.accountNumber']")
+    public WebElement payeeAccount;
+
+    @FindBy(xpath = "//input[@name='verifyAccount']")
+    public WebElement payeeVerifyAccount;
+
+    @FindBy(xpath = "//input[@name='amount']")
+    public WebElement payeeAmount;
+
+    @FindBy(xpath = "//input[@value='Send Payment']")
+    public WebElement btnPayeeSendPayment;
+
+    @FindBy(xpath = "//div[@id='billpayResult']")
+    public WebElement payeePaymentSuccess;
 
 
 }

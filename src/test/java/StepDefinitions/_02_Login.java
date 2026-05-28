@@ -5,6 +5,7 @@ package StepDefinitions;
 //import io.cucumber.java.en.When;
 import Pages.LeftNav;
 import Utilities.GWD;
+import Utilities.Tools;
 import io.cucumber.java.en.*;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
@@ -21,9 +22,9 @@ public class _02_Login {
     }
     @When("Enter username password and click button")
     public void enter_username_password_and_click_button() {
-        ln.mySendKeys(ln.username,"emily.carter");
+        ln.mySendKeys(ln.username,_01_Register.username);
         // ln.username.sendKeys("emily.carter"); //kohne versiya
-        ln.mySendKeys(ln.password, "emily1234");
+        ln.mySendKeys(ln.password, _01_Register.password);
         // ln.password.sendKeys("emily1234");//kohne versiya
         ln.myClick(ln.btnLogin);
         //ln.btnLogin.click();//kohne versiya
@@ -42,6 +43,7 @@ public class _02_Login {
 
     @Then("User should login successfully")
     public void user_should_login_successfully() {
+        Tools.wait(2);
         String loginUrl = GWD.getDriver().getCurrentUrl();
         Assert.assertTrue(loginUrl.toLowerCase().contains("overview"));
         System.out.println("Girish dogrulandi");
