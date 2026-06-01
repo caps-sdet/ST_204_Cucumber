@@ -29,4 +29,19 @@ public class LeftNav extends ParentPage {
     @FindBy(xpath = "//a[text()='Bill Pay']")
     public WebElement billPay;
 
+    @FindBy(xpath = "//a[text()='Open New Account']")
+    public WebElement openNewAccount;
+
+    public WebElement getWebElement(String key){
+        switch (key.trim()){ // toLowerCase veya ignoreCase elave etmek olardi
+            case "openNewAccount" : return openNewAccount;
+            case "btnRegister" : return btnRegister;
+            case "btnLogin" : return btnLogin;
+
+            default: return null;
+        }
+    }
+
+
+
 }

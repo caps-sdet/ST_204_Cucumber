@@ -20,7 +20,9 @@ public class _03_BillPayment {
         Assert.assertTrue(billPayUrl.toLowerCase().contains("billpay"));
         System.out.println("Bill Pay page-e gedildi");
 
-        // Todo yazilacaq
+        // Todo Bu url uzerinde dogrulamani nece edim (Hansi classa elave) ki,
+        //  herzaman url uzerinde dogrulama ederken bu metodu cagirim
+        //  ve url-de hansi sozun kecdiyini manual daxil edib Assert edim ?
     }
 
     @And("User enters bill information for Electricity")
