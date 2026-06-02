@@ -13,7 +13,7 @@ public class AuthHelper {
     // data-lari alib debug ve ya manual yoxlama ede bileceyik
 
     public static void registerLogin (){
-        lastUsername = Tools.faker.name().username()+Tools.faker.number().digits(3);
+        lastUsername = Tools.faker.name().username()+Tools.faker.number().digits(7);
         lastPassword = Tools.faker.internet().password()+Tools.faker.number().digits(3);
 
         LeftNav ln = new LeftNav();
